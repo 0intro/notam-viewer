@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-01T10:10:23.893Z",
-  "sourceSha256": "1aab80ccfa203a0d02476c16ac282d9e787cf3d08700d7365c5c5502a0db8ba7",
-  "rawRowCount": 86329,
-  "rowCount": 41850,
-  "runwayCount": 47328,
+  "generatedAt": "2026-12-01T20:33:49.462Z",
+  "sourceSha256": "e58eba02c17ac4eff25b6b08ee15f9185c3eb15c77b7b44023004aee3f3af923",
+  "rawRowCount": 86410,
+  "rowCount": 41898,
+  "runwayCount": 48839,
   "unknownTypes": []
 }
